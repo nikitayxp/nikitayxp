@@ -33,11 +33,6 @@ Junior IT Technician with 600 hours of hands-on experience in technical support,
 A fitness workout tracking web application inspired by Hevy. Log exercises, track progress, and view training history with a responsive interface and user authentication.
 `Next.js` `Supabase` `Tailwind CSS`
 
-### 📚 [Classroom Downloader](https://github.com/nikitayxp/ClassroomDownloader)
-Python automation script to automatically download and organize Google Classroom materials locally.
-`Python` `Google API` `OS Automation`
-
-
 ## 🌍 Languages
 - 🇵🇹 Portuguese: Native
 - 🇷🇴 Romanian: Native
