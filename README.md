@@ -1,44 +1,59 @@
-# 👋 Hello! I'm Nikita Slobodeniuc
+# Nikita Slobodeniuc
 
-## 🚀 About Me
+I build web and mobile applications, with a focus on useful products, clean interfaces, and end-to-end development.
 
-Junior IT Technician with 600 hours of hands-on experience in technical support, onboarding, and Windows system configuration in corporate and educational environments. Currently pursuing a Professional Higher Education degree (CTeSP) in Software Development at ISTEC Lisbon, focusing on deepening skills in C#, SQL, Python, and Web technologies.
+Currently working with TypeScript, React Native, Next.js, Supabase, and modern web technologies. I enjoy turning ideas into complete applications: from UI and authentication to database design, APIs, and deployment.
 
-🔗 **[LinkedIn](https://www.linkedin.com/in/nikita-slobodeniuc)**
+## What I'm working on
 
-## 💻 Tech Stack
+- Building full-stack web and mobile applications
+- Improving my skills in TypeScript, React Native, Next.js, and SQL
+- Creating projects with authentication, databases, real-time features, and responsive design
+- Learning more about software architecture, backend development, and deployment workflows
 
-### Languages
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+## Tech Stack
 
-### Frameworks & Web
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Languages**
 
-### Backend & Tools
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+`TypeScript` `JavaScript` `C#` `C++` `Kotlin` `Python` `SQL` `HTML` `CSS`
 
-## 🚀 Featured Projects
+**Frontend and Mobile**
 
-### 🏋️ [LyftTrack](https://lyfttrack-site.vercel.app/)
-A fitness workout tracking web application inspired by Hevy. Log exercises, track progress, and view training history with a responsive interface and user authentication.
-`Next.js` `Supabase` `Tailwind CSS`
+`React` `React Native` `Expo` `Next.js` `Tailwind CSS` `Framer Motion`
 
-## 🌍 Languages
-- 🇵🇹 Portuguese: Native
-- 🇷🇴 Romanian: Native
-- 🇬🇧 English: Intermediate (B1-B2)
+**Backend and Cloud**
 
-## 📫 Get in Touch
+`Supabase` `PostgreSQL` `Firebase` `REST APIs` `Vercel`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikita-slobodeniuc)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikitayxp@gmail.com)
+**Tools**
+
+`Git` `GitHub` `VS Code` `Windows`
+
+## Projects
+
+### LyftTrack
+
+A workout tracking application built for mobile and web.
+
+Features include workout logging, live training sessions with sets and rest timers, routine templates, progress statistics, body measurements, authentication, public profiles, and social interactions.
+
+Built with `React Native`, `Expo`, `Next.js`, `TypeScript`, and `Supabase`.
+
+- Live app: [lyfttrack-app.vercel.app](https://lyfttrack-app.vercel.app/)
+- Landing page: [lyfttrack-site.vercel.app](https://lyfttrack-site.vercel.app/)
+
+### Personal Portfolio
+
+A bilingual personal portfolio built with a strong focus on motion, accessibility, performance, and a polished user experience.
+
+It includes PT/EN support, dark and light themes, scroll-based animations, a validated contact form, rate limiting, and secure environment-variable handling.
+
+Built with `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `Framer Motion`, `Zod`, and `Resend`.
+
+- Website: [portfolio-nikita-slobodeniuc.vercel.app](https://portfolio-nikita-slobodeniuc.vercel.app/)
+
+## Connect
+
+- LinkedIn: [nikita-slobodeniuc](https://www.linkedin.com/in/nikita-slobodeniuc)
+- Portfolio: [portfolio-nikita-slobodeniuc.vercel.app](https://portfolio-nikita-slobodeniuc.vercel.app/)
+- Email: [nikitayxp@gmail.com](mailto:nikitayxp@gmail.com)
