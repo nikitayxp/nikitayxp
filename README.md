@@ -50,10 +50,10 @@ It includes PT/EN support, dark and light themes, scroll-based animations, a val
 
 Built with `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `Framer Motion`, `Zod`, and `Resend`.
 
-- Website: [portfolio-nikita-slobodeniuc.vercel.app](https://portfolio-nikita-slobodeniuc.vercel.app/)
+- Website: [nikitayxp.is-a.dev](https://nikitayxp.is-a.dev/)
 
 ## Connect
 
 - LinkedIn: [nikita-slobodeniuc](https://www.linkedin.com/in/nikita-slobodeniuc)
-- Portfolio: [portfolio-nikita-slobodeniuc.vercel.app](https://portfolio-nikita-slobodeniuc.vercel.app/)
+- Portfolio: [nikitayxp.is-a.dev](https://nikitayxp.is-a.dev/)
 - Email: [nikitayxp@gmail.com](mailto:nikitayxp@gmail.com)
