@@ -48,7 +48,7 @@ A bilingual personal portfolio built with a strong focus on motion, accessibilit
 
 It includes PT/EN support, dark and light themes, scroll-based animations, a validated contact form, rate limiting, and secure environment-variable handling.
 
-Built with `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `Framer Motion`, `Zod`, and `Resend`.
+Built with `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `Framer Motion`.
 
 - Website: [nikitayxp.is-a.dev](https://nikitayxp.is-a.dev/)
 
