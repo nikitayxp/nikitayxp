@@ -1,56 +1,53 @@
 # Nikita Slobodeniuc
 
-I build web and mobile applications, with a focus on useful products, clean interfaces, and end-to-end development.
+Software Development student at ISTEC Lisbon, with a background in IT support.
 
-Currently working with TypeScript, React Native, Next.js, Supabase, and modern web technologies. I enjoy turning ideas into complete applications: from UI and authentication to database design, APIs, and deployment.
+I'm in the second year of the Software Development CTeSP and have completed a vocational course in IT Systems Management and Programming. I completed two curricular IT internships at Wellow Network and Colégio Integrado Monte Maior, totalling 600 hours.
 
-## What I'm working on
+I'm looking for opportunities in technology where I can contribute, learn from experienced professionals and develop my skills. I live in Loures, in the Lisbon area, and hold a driving licence.
 
-- Building full-stack web and mobile applications
-- Improving my skills in TypeScript, React Native, Next.js, and SQL
-- Creating projects with authentication, databases, real-time features, and responsive design
-- Learning more about software architecture, backend development, and deployment workflows
+## What I'm learning
 
-## Tech Stack
+My studies cover programming fundamentals, different programming languages, databases and application development, including C# and web technologies. I complement my coursework with personal projects and programming exercises.
 
-**Languages**
+`C#` `SQL` `HTML` `CSS` `JavaScript` `Git` `GitHub`
 
-`TypeScript` `JavaScript` `C#` `C++` `Kotlin` `Python` `SQL` `HTML` `CSS`
+## IT support experience
 
-**Frontend and Mobile**
+During my internships, I worked on:
 
-`React` `React Native` `Expo` `Next.js` `Tailwind CSS` `Framer Motion`
-
-**Backend and Cloud**
-
-`Supabase` `PostgreSQL` `Firebase` `REST APIs` `Vercel`
-
-**Tools**
-
-`Git` `GitHub` `VS Code` `Windows`
+- User support and hardware and software troubleshooting
+- Preparing and maintaining computers
+- Installing and configuring Windows and software
+- Setting up equipment for new users
 
 ## Projects
 
-### LyftTrack
-
-A workout tracking application built for mobile and web.
-
-Features include workout logging, live training sessions with sets and rest timers, routine templates, progress statistics, body measurements, authentication, public profiles, and social interactions.
-
-Built with `React Native`, `Expo`, `Next.js`, `TypeScript`, and `Supabase`.
-
-- Live app: [lyfttrack-app.vercel.app](https://lyfttrack-app.vercel.app/)
-- Landing page: [lyfttrack-site.vercel.app](https://lyfttrack-site.vercel.app/)
-
 ### Personal Portfolio
 
-A bilingual personal portfolio built with a strong focus on motion, accessibility, performance, and a polished user experience.
+A bilingual personal portfolio (PT/EN) presenting my background, experience and projects.
 
-It includes PT/EN support, dark and light themes, scroll-based animations, a validated contact form, rate limiting, and secure environment-variable handling.
-
-Built with `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `Framer Motion`.
+Technologies used: `Next.js` `React` `TypeScript` `Tailwind CSS` `Framer Motion`
 
 - Website: [nikitayxp.is-a.dev](https://nikitayxp.is-a.dev/)
+- Repository: [portfolio-site](https://github.com/nikitayxp/portfolio-site)
+
+### LyftTrack — Project website
+
+A website introducing LyftTrack, with information about the project and the application's features.
+
+Technologies used: `Next.js` `TypeScript`
+
+- Website: [lyfttrack-site.vercel.app](https://lyfttrack-site.vercel.app/)
+
+### LyftTrack — Web application
+
+A personal web application project for logging workouts and tracking progress. In development.
+
+Technologies used: `React Native` `Expo` `TypeScript` `Supabase`
+
+- Application: [lyfttrack-app.vercel.app](https://lyfttrack-app.vercel.app/)
+- Repository: [lyfttrack](https://github.com/nikitayxp/lyfttrack)
 
 ## Connect
 
